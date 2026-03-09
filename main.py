@@ -2,6 +2,7 @@ import storage as q
 import matplotlib.pyplot as plt
 import utils as p
 
+
 # 放置算法的步长参数
 PLACEMENT_STEP_SIZE = 3
 

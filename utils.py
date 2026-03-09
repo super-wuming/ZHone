@@ -1,3 +1,4 @@
+
 def determine_polygon_direction(coordinates):
     """
     判断多边形的方向（顺时针或逆时针）

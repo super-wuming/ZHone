@@ -4,6 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon
 
+
 # 全局图形数据存储数组
 shapes_data = []
 
